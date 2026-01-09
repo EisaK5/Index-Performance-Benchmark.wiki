@@ -31,6 +31,14 @@ My main objective is to have a function web application supported by my database
 ## Deliverables
 Web application with a host of multiple stock data configuration features
 ### Iteration 1
+* Create schema 
+* Imported stock data successfully 
+* Test Query data
 ### Iteration 2
+* Design frontend UI
+* build and implement designed UI
 ### Iteration 3
+* write API routes 
+* test functionality of website
 ## My Qualifications
+https://drive.google.com/file/d/1TTH25SvFb1uq3tW6aEspIlmR2_gLZCsg/view?usp=sharing
