@@ -34,11 +34,13 @@ Web application with a host of multiple stock data configuration features
 * Create schema 
 * Imported stock data successfully 
 * Test Query data
-### Iteration 2
+### Iteration 2 (Current)
+* import database into raspberry pi
 * Design frontend UI
 * build and implement designed UI
-### Iteration 3
 * write API routes 
+### Iteration 3
 * test functionality of website
+* enhance frontend UI
 ## My Qualifications
 https://drive.google.com/file/d/1TTH25SvFb1uq3tW6aEspIlmR2_gLZCsg/view?usp=sharing
